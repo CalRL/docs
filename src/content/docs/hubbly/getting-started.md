@@ -9,9 +9,9 @@ sidebar_position: 2
 Follow these steps to install **Hubbly** on your Minecraft server.
 
 ### 📦 1. Download the Plugin
-1. Go to the **[Releases](https://github.com/YourUsername/YourRepo/releases)** page.
+1. Go to the **[Releases](https://github.com/CalRL/Hubbly/releases)** page.
 2. Find the latest release at the top of the list.
-3. Download the `.jar` file (usually named like `Hubbly-x.x.x.jar`) under the **Assets** section.
+3. Download the `Hubbly-x.x.x.jar` file under the **Assets** section.
 
 > ⚠ **Important:** Avoid downloading the `Source code` archives unless you plan to build the plugin yourself.
 
@@ -41,6 +41,6 @@ Follow these steps to install **Hubbly** on your Minecraft server.
 - **Plugin not loading?**
     - Make sure you’re using the correct `.jar` for your Minecraft version.
 - **Still stuck?**
-    - Open an issue on the [GitHub Issues](https://github.com/YourUsername/YourRepo/issues) page.
-    - Or, [join the discord](https://discord.com/invite/tM5JVsGWnY).
+    - Open an issue on the [GitHub Issues](https://github.com/CalRL/Hubbly/issues) page.
+    - Or, [join the discord](https://discord.cal.ceo).
     - Include your Minecraft version, plugin version, and any error logs.
