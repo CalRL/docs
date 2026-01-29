@@ -23,6 +23,19 @@ default_language: en
 * `notify_on_no_update`: Disabling this will prevent the "Hubbly is up to date" message from being sent on join.
 * `default_language` : When a player uses a language that isnt used, or simply for console, this defaults the language to a filename in Hubbly/languages
 
+## Storage
+```yaml
+database:
+  enabled: false
+  host: localhost
+  port: 3306
+  database: yourdatabase
+  username: yourusername
+  password: yourpassword
+
+```
+* `enabled` Setting this to true will attempt to connect to the database using the credentials provided.
+
 ## Disabled Worlds
 
 ```yaml

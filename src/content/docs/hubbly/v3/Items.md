@@ -28,9 +28,14 @@ items:
     material: EMERALD_BLOCK
     lore:
       - "&7Opens the shop"
-    enchanted: true
     actions:
       - "[PLAYER] buy"
-
+  movement:
+    name: "&aMovement"
+    material: FEATHER
+    lore:
+      - "&7Click me to open the movement menu"
+    actions:
+      - "[PLAYER] hubbly menu movement"
 ```
 
